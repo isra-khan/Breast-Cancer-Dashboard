@@ -130,3 +130,9 @@ for the positive-node count column.
 - It does not provide diagnosis, prognosis, treatment recommendations, or other clinical guidance.
 - Summary statistics and charts describe the current filtered cohort and should not be interpreted as causal results.
 - The bundled CSV has a misspelled positive-node column (`Reginol Node Positive`). The dashboard handles this spelling and also accepts corrected variants.
+
+
+
+https://github.com/user-attachments/assets/a35be3cb-c395-4e3c-b141-747536f58996
+
+
